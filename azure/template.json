@@ -64,12 +64,6 @@
         "logAnalyticsWorkspaceName": {
             "type": "string"
         },
-        "loggingRedisConnectionString": {
-            "type": "securestring"
-        },
-        "loggingRedisKey": {
-            "type": "string"
-        },
         "configurationStorageConnectionString": {
             "type": "securestring"
         },
