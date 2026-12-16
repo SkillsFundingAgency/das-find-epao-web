@@ -14,7 +14,5 @@
         public const string ChooseCourse = "choose-course";
         public const string CourseEpaos = "course-epaos";
         public const string CourseEpao = "course-epao";
-
-        public const string AccessibilityStatement = "accessibility-statement";
     }
 }
